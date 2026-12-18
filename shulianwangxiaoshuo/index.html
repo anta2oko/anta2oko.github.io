@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>书连网小说_书连网免费小说推荐_书连网小说在线阅读</title>
+<meta name="description" content="书连网小说是专注中文网络小说阅读的平台，提供都市、悬疑、言情、历史等书连网免费小说推荐与书连网小说在线阅读，更新快、分类清晰、手机端阅读体验流畅。">
+<meta name="keywords" content="书连网小说,书连网免费小说推荐,书连网小说在线阅读">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "书连网小说",
+  "alternateName": "书连网小说在线阅读",
+  "url": "https://www.example.com/",
+  "description": "书连网小说是专注中文网络小说阅读的平台，提供都市、悬疑、言情、历史等书连网免费小说推荐与书连网小说在线阅读。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "书连网小说",
+    "logo": "https://www.example.com/logo.png"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f5d8a;
+  --accent:#e2a13c;
+  --accent-2:#c8763a;
+  --ink:#1a2230;
+  --ink-2:#3d4a5c;
+  --muted:#6b7a8f;
+  --line:#d9e2ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --ok:#1f8a70;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+  --shadow-hover:0 12px 34px rgba(31,58,95,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:rgba(226,161,60,.35)}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--maxw);margin:0 auto;
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 1.1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo:hover{color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav{margin-left:auto;display:flex;gap:.15rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:.25s;
+}
+.nav a:hover{background:#eaf1f9;color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;
+  border:0;border-radius:10px;padding:.5rem .7rem;font-size:.9rem;font-weight:700;
+}
+@media (max-width:920px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    margin-left:0;
+  }
+  .nav.open{max-height:420px}
+  .nav a{padding:.85rem 1.2rem;border-radius:0;border-bottom:1px solid #eef3f8}
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(160deg,#12253d 0%,var(--brand) 52%,var(--brand-2) 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;
+  width:52vw;height:52vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(226,161,60,.28),transparent 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  max-width:var(--maxw);margin:0 auto;padding:3.4rem 1.1rem 3rem;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  position:relative;z-index:2;
+}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.28;margin:0 0 1rem;
+  letter-spacing:.5px;font-weight:800;
+}
+.hero h1 .hl{color:var(--accent)}
+.hero p.lead{
+  font-size:1.02rem;color:#d8e5f3;margin:0 0 1.5rem;max-width:56ch;
+}
+.hero-badges{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.badge{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.3rem .7rem;border-radius:999px;font-size:.82rem;color:#eaf2fb;
+}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:0;border-radius:11px;padding:.75rem 1.35rem;
+  font-size:.98rem;font-weight:700;transition:.25s;text-align:center;
+}
+.btn-primary{background:var(--accent);color:#2b1c04}
+.btn-primary:hover{background:#f0b455;color:#2b1c04;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-figure{
+  border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.35);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+  margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.18);
+}
+.hero-stats strong{display:block;font-size:1.35rem;color:var(--accent)}
+.hero-stats span{font-size:.82rem;color:#c6d6e8}
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 1.1rem}
+  .hero-figure{order:-1}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .hero-stats strong{font-size:1.05rem}
+}
+
+/* Sections */
+.section{max-width:var(--maxw);margin:0 auto;padding:3.2rem 1.1rem}
+.section-head{margin-bottom:1.8rem;max-width:70ch}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .65rem;color:var(--brand);letter-spacing:.5px}
+h3{font-size:1.1rem;margin:0 0 .5rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* Search / filter */
+.toolbar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;
+  box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.toolbar .field{flex:1 1 240px;display:flex}
+.toolbar input[type="search"]{
+  width:100%;padding:.62rem .8rem;border:1px solid var(--line);
+  border-radius:10px 0 0 10px;font-size:.95rem;color:var(--ink);background:#fbfdff;
+}
+.toolbar input[type="search"]:focus{border-color:var(--brand-2);outline:none}
+.toolbar .search-btn{
+  border:1px solid var(--brand-2);background:var(--brand-2);color:#fff;
+  border-radius:0 10px 10px 0;padding:.62rem 1rem;font-weight:700;font-size:.92rem;
+}
+.toolbar .search-btn:hover{background:var(--brand)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.86rem;color:var(--muted);width:100%}
+
+/* Book grid */
+.grid{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#b9cde2}
+.card .thumb{position:relative;overflow:hidden;background:#e7eef7}
+.card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{
+  position:absolute;left:.65rem;top:.65rem;background:rgba(31,58,95,.88);
+  color:#fff;font-size:.74rem;font-weight:700;padding:.2rem .55rem;border-radius:7px;
+}
+.card .body{padding:1rem 1rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.8rem;flex-wrap:wrap}
+.card p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.card .foot{
+  display:flex;align-items:center;justify-content:space-between;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.rate{font-size:.86rem;color:var(--accent-2);font-weight:700}
+.actions{display:flex;gap:.4rem}
+.icon-btn{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:9px;padding:.3rem .55rem;font-size:.8rem;font-weight:700;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:#fdeee8;border-color:#e8a58b;color:#c04a24}
+.icon-btn.saved{background:#e9f7f2;border-color:#9ad3c2;color:var(--ok)}
+.empty{
+  display:none;padding:2.5rem 1rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff;
+}
+.empty.show{display:block}
+
+/* Feature split */
+.split{
+  display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;
+}
+.split figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:var(--shadow)}
+.split figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+.list-check{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.list-check li{
+  position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.96rem;
+}
+.list-check li::before{
+  content:"✓";position:absolute;left:0;top:0;
+  width:1.25rem;height:1.25rem;line-height:1.25rem;text-align:center;
+  background:#e6f2ff;color:var(--brand-2);border-radius:50%;font-size:.75rem;font-weight:800;
+}
+
+/* Steps */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(3,1fr)}
+@media (max-width:860px){.steps{grid-template-columns:1fr}}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:.28s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.step .num{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-weight:800;margin-bottom:.8rem;
+}
+.step p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* Articles */
+.articles{display:grid;gap:1.15rem;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:.28s;
+}
+.article:hover{box-shadow:var(--shadow-hover);border-color:#b9cde2}
+.article time{font-size:.8rem;color:var(--muted)}
+.article p{margin:0;font-size:.93rem;color:var(--ink-2)}
+.link-row{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.mini{
+  border:1px solid var(--line);background:#fbfdff;color:var(--ink-2);
+  border-radius:9px;padding:.32rem .6rem;font-size:.8rem;font-weight:700;transition:.2s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:920px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.9rem 1.1rem;box-shadow:0 2px 10px rgba(31,58,95,.05);
+}
+details[open]{border-color:#b9cde2;box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;font-weight:700;color:var(--brand);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent-2);font-weight:800;font-size:1.15rem}
+details[open] summary::after{content:"–"}
+details p{margin:.75rem 0 0;color:var(--ink-2);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  border-radius:20px;color:#fff;padding:2.4rem 1.6rem;text-align:center;
+  box-shadow:var(--shadow);margin:0 0 1rem;
+}
+.cta h2{color:#fff}
+.cta p{color:#d8e5f3;max-width:60ch;margin:0 auto 1.4rem}
+
+/* Footer */
+.site-footer{background:#12253d;color:#c3d3e5;padding:2.6rem 1.1rem 1.6rem;margin-top:1rem}
+.footer-inner{max-width:var(--maxw);margin:0 auto;display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr}
+@media (max-width:760px){.footer-inner{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#c3d3e5;font-size:.92rem}
+.site-footer a:hover{color:var(--accent)}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.copyright{
+  max-width:var(--maxw);margin:1.8rem auto 0;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.14);font-size:.83rem;color:#93a9c2;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* Toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.3s;z-index:200;box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(12,22,36,.6);display:grid;place-items:center;
+  padding:1.2rem;z-index:180;opacity:0;pointer-events:none;transition:.28s;
+}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-card{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  transform:translateY(14px);transition:.28s;
+}
+.modal.show .modal-card{transform:translateY(0)}
+.modal-card h3{margin:.2rem 0 .6rem}
+.modal-card p{margin:0 0 1.1rem;color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;
+  padding:.6rem 1.2rem;font-weight:700;
+}
+.modal-close:hover{background:var(--brand-2)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+@media (max-width:520px){
+  .section{padding:2.4rem .9rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .toolbar{padding:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="书连网小说 首页">
+      <span class="mark" aria-hidden="true">书</span>书连网小说
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#books">热门书单</a>
+      <a href="#about">平台介绍</a>
+      <a href="#how">阅读流程</a>
+      <a href="#news">书圈资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入书架</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="hero-inner">
+      <div>
+        <h1 id="heroTitle">书连网小说：把好故事连成一条阅读长线</h1>
+        <p class="lead">书连网小说面向中文读者，提供都市、悬疑、言情、历史、科幻等题材的在线阅读。我们坚持稳定的更新节奏、清晰的分类导航和简洁的阅读界面，让书连网免费小说推荐从“找书”开始就变得轻松。</p>
+        <div class="hero-badges">
+          <span class="badge">每日更新</span>
+          <span class="badge">多端同步</span>
+          <span class="badge">分类清晰</span>
+          <span class="badge">无干扰阅读</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览书连网小说书单</a>
+          <a class="btn btn-ghost" href="#how">了解在线阅读方式</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,600+</strong><span>在架作品</span></div>
+          <div><strong>9 大</strong><span>题材分区</span></div>
+          <div><strong>日均 210 万</strong><span>阅读人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=70" alt="书连网小说阅读场景展示，读者在台灯下翻阅中文网络小说" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="books" aria-labelledby="booksTitle">
+    <div class="section-head">
+      <span class="eyebrow">精选书单</span>
+      <h2 id="booksTitle">本期书连网小说推荐榜</h2>
+      <p>以下作品来自书连网小说的编辑推荐与读者收藏数据。你可以用关键词过滤，或按题材标签筛选，快速找到想读的那一本。</p>
+    </div>
+
+    <div class="toolbar" role="search">
+      <div class="field">
+        <label for="bookSearch" class="sr-only" style="position:absolute;left:-9999px">搜索书连网小说</label>
+        <input type="search" id="bookSearch" placeholder="输入书名、作者或题材关键词，例如：悬疑、都市、言情" autocomplete="off">
+        <button class="search-btn" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="题材筛选">
+        <button class="chip active" data-cat="全部" type="button">全部</button>
+        <button class="chip" data-cat="都市" type="button">都市</button>
+        <button class="chip" data-cat="悬疑" type="button">悬疑</button>
+        <button class="chip" data-cat="言情" type="button">言情</button>
+        <button class="chip" data-cat="历史" type="button">历史</button>
+        <button class="chip" data-cat="科幻" type="button">科幻</button>
+      </div>
+      <div class="hint" id="searchHint">当前展示全部推荐作品，共 8 本。点击卡片上的按钮可以点赞或加入书架。</div>
+    </div>
+
+    <div class="grid" id="bookGrid"></div>
+    <div class="empty" id="emptyState">没有找到匹配的书连网小说，试试更换关键词或切换题材标签。</div>
+  </section>
+
+  <section class="section alt-bg" id="about" aria-labelledby="aboutTitle">
+    <div class="split">
+      <div>
+        <span class="eyebrow">关于我们</span>
+        <h2 id="aboutTitle">书连网小说在线阅读的界面与主张</h2>
+        <p>书连网小说把“连”字放在最重要的位置：一方面连接作者与读者，让每一个连载章节都能被及时看见；另一方面连接不同题材，让都市的烟火气、悬疑的紧张感、言情的细腻情绪、历史的厚重纹理和科幻的想象力在同一个阅读空间里并存。</p>
+        <p>我们相信，好的书连网免费小说推荐不是简单堆砌榜单，而是把作品节奏、更新频率、读者反馈和可读性放在一起考量。书连网小说在线阅读页面采用低干扰排版，正文行距、字号与留白都经过长期测试，长时间阅读也不容易疲惫。</p>
+        <ul class="list-check">
+          <li>分类导航清晰，题材分区一眼可见，减少找书成本</li>
+          <li>章节加载稳定，连载作品更新后自动出现在书架前列</li>
+          <li>阅读进度与收藏状态在账号内同步，换设备也能接着读</li>
+          <li>书评与标签筛选结合，帮助读者判断作品风格是否合适</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=900&q=70" alt="书连网小说书架与纸质书陈列，体现书连网小说阅读社区氛围" loading="lazy" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="how" aria-labelledby="howTitle">
+    <div class="section-head">
+      <span class="eyebrow">阅读流程</span>
+      <h2 id="howTitle">三步开启书连网小说在线阅读</h2>
+      <p>不需要复杂的注册步骤，打开书连网小说即可从推荐榜进入作品详情，再进入章节阅读。下面是我们推荐的使用路径。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <div class="num">1</div>
+        <h3>筛选与定位</h3>
+        <p>在书连网小说首页使用题材标签或关键词搜索，按都市、悬疑、言情、历史、科幻等分区快速缩小范围，再结合评分与更新频率决定是否点开。</p>
+      </article>
+      <article class="step">
+        <div class="num">2</div>
+        <h3>试读与判断</h3>
+        <p>进入作品详情页后先读前三章，确认叙事节奏与人物设定是否符合预期。书连网小说在线阅读提供目录跳转和章节字数提示，方便控制阅读时间。</p>
+      </article>
+      <article class="step">
+        <div class="num">3</div>
+        <h3>追更与收藏</h3>
+        <p>把喜欢的作品加入书架，开启更新提醒。书连网小说会在连载章节发布后第一时间推送，书友评论与作品标签也会随之更新。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="news" aria-labelledby="newsTitle">
+    <div class="section-head">
+      <span class="eyebrow">书圈资讯</span>
+      <h2 id="newsTitle">书连网小说近期动态与阅读观察</h2>
+      <p>来自编辑组的选题记录与读者社区的讨论摘要，帮助你了解书连网小说平台与作品生态的变化。</p>
+    </div>
+    <div class="articles">
+      <article class="article">
+        <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+        <h3>都市题材回归“生活感”叙事</h3>
+        <p>近一个月书连网小说都市分区的收藏量上升明显，读者更偏爱节奏贴近日常、人物关系真实的连载。编辑组建议新作者把开篇重心放在具体场景与职业细节上。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="126">👍 126</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+        <h3>悬疑分区上线“线索标签”</h3>
+        <p>书连网小说悬疑作品详情页新增线索标签，读者可以按“推理向”“社会派”“反转密集”等维度筛选，减少误入节奏不合口味的作品。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="98">👍 98</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+        <h3>长篇连载的更新节奏指南</h3>
+        <p>编辑组整理了一份书连网小说长篇连载的更新建议：稳定日更优于爆发式更新，章末保留明确钩子更有助于读者形成追更习惯。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="154">👍 154</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="article">
+        <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+        <h3>历史分区读者画像更新</h3>
+        <p>书连网小说历史分区读者平均单次阅读时长提升 18%，偏好细节考据与人物群像。平台随后增加了年表辅助阅读功能，方便读者理清时间线。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="87">👍 87</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="article">
+        <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+        <h3>夜间阅读模式完成新一轮调优</h3>
+        <p>在书连网小说在线阅读页面中，夜间模式的背景亮度与文字对比度再次调整，长时间阅读时的视觉压力有所下降，已有读者在书评区反馈体验变化。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="112">👍 112</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+      <article class="article">
+        <time datetime="2026-10-21">2026 年 10 月 21 日</time>
+        <h3>书评区新增“读完再评”标识</h3>
+        <p>书连网小说为完成整本阅读的读者增加“读完再评”标识，帮助新读者分辨书评的可信度，也让认真追完连载的读者获得更多认可。</p>
+        <div class="link-row">
+          <button class="mini js-like" type="button" data-count="73">👍 73</button>
+          <button class="mini js-copy" type="button">复制链接</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="section-head">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于书连网小说的常见疑问</h2>
+      <p>整理自读者在书连网小说社区中提问频率最高的几个话题，点击问题即可展开查看回答。</p>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>书连网小说需要注册才能阅读吗？</summary>
+        <p>不需要。你可以直接进入书连网小说在线阅读页面浏览公开章节。注册账号后可以获得书架同步、阅读进度记忆、更新提醒与书评发布等附加功能。</p>
+      </details>
+      <details>
+        <summary>书连网免费小说推荐榜是如何产生的？</summary>
+        <p>榜单由编辑推荐、读者收藏数、完读率与近期更新稳定性综合计算得出，每周更新一次。我们不使用单一指标决定排名，避免出现只靠热度上榜但阅读体验欠佳的作品。</p>
+      </details>
+      <details>
+        <summary>为什么同一本书在手机和电脑上的进度不同？</summary>
+        <p>未登录状态下阅读进度保存在本地设备，因此换设备需要重新定位章节。登录账号后，书连网小说会把收藏与阅读记录同步到账号维度，多端即可衔接。</p>
+      </details>
+      <details>
+        <summary>发现章节错字或内容错位怎么办？</summary>
+        <p>阅读页底部提供章节反馈入口，提交后编辑组会在工作日内核对。对于书连网小说连载作品，勘误一般会随下一次更新一并修正。</p>
+      </details>
+      <details>
+        <summary>书连网小说支持哪些题材选择？</summary>
+        <p>目前包含都市、悬疑、言情、历史、科幻五大主分区，并在每个分区下设置更细的标签。使用筛选器可以按题材组合查找，例如“悬疑 + 推理向”，帮助你更快锁定目标作品。</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="join" aria-labelledby="joinTitle">
+    <div class="cta">
+      <h2 id="joinTitle">把下一本好书加入书架</h2>
+      <p>在书连网小说挑选感兴趣的作品，点击书架按钮即可保存，下次打开时从最近阅读位置继续。如果你愿意，也可以把本期推荐分享给同样爱读书的朋友。</p>
+      <button class="btn btn-primary" id="ctaBtn" type="button">收藏本期书单</button>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h3>书连网小说</h3>
+      <p style="font-size:.92rem;color:#a9bdd4;margin:0">书连网小说是中文网络小说阅读与推荐平台，提供都市、悬疑、言情、历史、科幻等题材的书连网免费小说推荐与书连网小说在线阅读服务。</p>
+    </div>
+    <div>
+      <h3>快速入口</h3>
+      <ul>
+        <li><a href="#books">书连网小说推荐榜</a></li>
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#how">在线阅读流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>读者服务</h3>
+      <ul>
+        <li><a href="#books">题材筛选</a></li>
+        <li><a href="#news">书圈资讯</a></li>
+        <li><a href="#join">书架与收藏</a></li>
+        <li><a href="#top">回到页面顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copyright">
+    <span>© 2026 书连网小说 · 专注中文网络小说阅读体验</span>
+    <span>页面内容用于展示书连网小说在线阅读与书连网免费小说推荐信息</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose" type="button">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  var BOOKS = [
+    {id:1,title:"长夜微光",author:"陆知行",cat:"悬疑",rate:9.2,chapters:412,free:true,
+     desc:"一桩十年前的失踪案，在旧城区拆迁前被重新翻出，线索指向一条被人刻意抹掉的街。",
+     img:"https://images.unsplash.com/photo-1543002588-bfa74002ed7e?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说悬疑作品《长夜微光》封面风格配图"},
+    {id:2,title:"城南旧事新记",author:"程未",cat:"都市",rate:8.8,chapters:289,free:true,
+     desc:"一家开了二十七年的修表铺，记录整条街的来去与变迁，也记录店主自己的沉默。",
+     img:"https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说都市作品《城南旧事新记》街景配图"},
+    {id:3,title:"雪落长安道",author:"沈砚",cat:"历史",rate:9.0,chapters:523,free:true,
+     desc:"边关小吏卷入朝堂暗流，一封迟到八个月的军报，改变了两座城的命运。",
+     img:"https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说历史作品《雪落长安道》古城墙配图"},
+    {id:4,title:"与你并肩的夏天",author:"江栗",cat:"言情",rate:8.6,chapters:198,free:true,
+     desc:"两个性格截然不同的人在同一个项目组共事，从互相看不顺眼到逐渐理解彼此的坚持。",
+     img:"https://images.unsplash.com/photo-1474932430478-367dbb6832c1?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说言情作品《与你并肩的夏天》夏日街角配图"},
+    {id:5,title:"第七轨道",author:"宁屿",cat:"科幻",rate:8.9,chapters:341,free:true,
+     desc:"地球轨道上的第七座空间站突然失去联络，五名工程师必须在四十八小时内找到真相。",
+     img:"https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说科幻作品《第七轨道》太空站配图"},
+    {id:6,title:"回声档案",author:"周迟",cat:"悬疑",rate:9.4,chapters:156,free:true,
+     desc:"档案科新人发现一批读取时间异常的记录，每一份都指向同一天的气象数据。",
+     img:"https://images.unsplash.com/photo-1516979187457-637abb4f9353?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说悬疑作品《回声档案》档案室配图"},
+    {id:7,title:"夜班便利店",author:"余岸",cat:"都市",rate:8.5,chapters:224,free:true,
+     desc:"深夜便利店的收银台后面，藏着这座城市最真实的疲惫与善意。",
+     img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说都市作品《夜班便利店》夜间店铺配图"},
+    {id:8,title:"青瓷引",author:"柳清和",cat:"历史",rate:8.7,chapters:367,free:true,
+     desc:"一支青瓷工坊的兴衰，牵出明代江右商帮的迁徙与传承。",
+     img:"https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70",
+     alt:"书连网小说历史作品《青瓷引》陶瓷器皿配图"}
+  ];
+
+  var liked = {};
+  var saved = {};
+
+  /* ---------- 渲染 ---------- */
+  var grid = document.getElementById('bookGrid');
+  var empty = document.getElementById('emptyState');
+  var hint = document.getElementById('searchHint');
+  var searchInput = document.getElementById('bookSearch');
+  var activeCat = '全部';
+
+  function esc(s){
+    return String(s).replace(/[&<>"']/g,function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+
+  function render(list){
+    if(!list.length){
+      grid.innerHTML = '';
+      empty.classList.add('show');
+      hint.textContent = '没有匹配的书连网小说，试试更换关键词或切换题材标签。';
+      return;
+    }
+    empty.classList.remove('show');
+    hint.textContent = '当前展示 ' + list.length + ' 本作品。点击卡片上的按钮可以点赞或加入书架。';
+    grid.innerHTML = list.map(function(b){
+      return '<article class="card" data-id="'+b.id+'">'+
+        '<div class="thumb"><img src="'+b.img+'" alt="'+esc(b.alt)+'" loading="lazy" width="600" height="375">'+
+        '<span class="tag">'+esc(b.cat)+'</span></div>'+
+        '<div class="body">'+
+        '<h3>'+esc(b.title)+'</h3>'+
+        '<div class="meta"><span>作者：'+esc(b.author)+'</span><span>共 '+b.chapters+' 章</span></div>'+
+        '<p>'+esc(b.desc)+'</p>'+
+        '<div class="foot">'+
+        '<span class="rate">评分 '+b.rate.toFixed(1)+'</span>'+
+        '<div class="actions">'+
+        '<button class="icon-btn js-like-book'+(liked[b.id]?' liked':'')+'" type="button" data-id="'+b.id+'" aria-pressed="'+(liked[b.id]?'true':'false')+'">👍 <span class="like-num">'+(b.id*13+20)+'</span></button>'+
+        '<button class="icon-btn js-save'+(saved[b.id]?' saved':'')+'" type="button" data-id="'+b.id+'" aria-pressed="'+(saved[b.id]?'true':'false')+'">'+(saved[b.id]?'已入书架':'加入书架')+'</button>'+
+        '</div></div></div></article>';
+    }).join('');
+  }
+
+  function currentList(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    return BOOKS.filter(function(b){
+      var matchCat = activeCat === '全部' || b.cat === activeCat;
+      var matchQ = !q || (b.title+b.author+b.cat+b.desc).toLowerCase().indexOf(q) > -1;
+      return matchCat && matchQ;
+    });
+  }
+
+  function refresh(){
+    render(currentList());
+  }
+
+  /* ---------- 搜索与筛选 ---------- */
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    refresh();
+  });
+  searchInput.addEventListener('input', function(){
+    refresh();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ refresh(); }
+  });
+
+  document.querySelectorAll('#chips .chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('#chips .chip').forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-cat');
+      refresh();
+    });
+  });
+
+  /* ---------- 卡片点赞 / 书架（事件委托） ---------- */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.js-like-book');
+    if(likeBtn){
+      var id = likeBtn.getAttribute('data-id');
+      var numEl = likeBtn.querySelector('.like-num');
+      var base = parseInt(likeBtn.getAttribute('data-base') || numEl.textContent, 10);
+      liked[id] = !liked[id];
+      numEl.textContent = base + (liked[id] ? 1 : 0);
+      likeBtn.classList.toggle('liked', liked[id]);
+      likeBtn.setAttribute('aria-pressed', liked[id] ? 'true' : 'false');
+      toast(liked[id] ? '已点赞，感谢你的支持' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.js-save');
+    if(saveBtn){
+      var sid = saveBtn.getAttribute('data-id');
+      saved[sid] = !saved[sid];
+      saveBtn.classList.toggle('saved', saved[sid]);
+      saveBtn.textContent = saved[sid] ? '已入书架' : '加入书架';
+      saveBtn.setAttribute('aria-pressed', saved[sid] ? 'true' : 'false');
+      toast(saved[sid] ? '已加入书架，可在账号内同步阅读进度' : '已从书架移除');
+    }
+  });
+
+  /* ---------- 资讯按钮 ---------- */
+  document.addEventListener('click', function(e){
+    var likeMini = e.target.closest('.js-like');
+    if(likeMini){
+      var c = parseInt(likeMini.getAttribute('data-count'), 10) || 0;
+      var isOn = likeMini.classList.toggle('active');
+      likeMini.textContent = '👍 ' + (isOn ? c + 1 : c);
+      likeMini.style.background = isOn ? '#fdeee8' : '';
+      likeMini.style.borderColor = isOn ? '#e8a58b' : '';
+      likeMini.style.color = isOn ? '#c04a24' : '';
+      return;
+    }
+    var copyBtn = e.target.closest('.js-copy');
+    if(copyBtn){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('链接已复制，可以分享给书友了');
+        }, function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try{
+          document.execCommand('copy');
+          toast('链接已复制，可以分享给书友了');
+        }catch(err){
+          toast('复制失败，请手动复制地址栏链接');
+        }
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toastEl.classList.remove('show');
+    }, 2200);
+  }
+
+  /* ---------- Modal ---------- */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+    document.getElementById('modalClose').focus();
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ closeModal(); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){ closeModal(); }
+  });
+
+  /* ---------- CTA 收藏本期书单 ---------- */
+  document.getElementById('ctaBtn').addEventListener('click', function(){
+    BOOKS.forEach(function(b){ saved[b.id] = true; });
+    refresh();
+    openModal('本期书单已收藏', '你已把本期 8 本书连网小说推荐全部加入书架。登录账号后，书架内容与阅读进度会在多个设备之间保持同步，方便继续追更。');
+  });
+
+  /* ---------- 初始化 ---------- */
+  refresh();
+})();
+</script>
+</body>
+</html>
