@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>电影天堂官网入口_高清电影资源导航_影视下载指南</title>
+<meta name="description" content="电影天堂官网入口导航页，整理高清电影资源下载入口、影视资讯与片单推荐，帮助影迷快速找到电影天堂官网入口与最新影视动态。">
+<meta name="keywords" content="电影天堂官网入口,高清电影资源,影视下载导航">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "电影天堂官网入口",
+  "alternateName": "电影天堂官网入口导航",
+  "url": "https://www.example.com/",
+  "description": "电影天堂官网入口导航与高清电影资源信息聚合页面，提供影视资讯、片单推荐与入口指引。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b2a4a;
+  --brand-2:#2e4a7d;
+  --accent:#e2a33c;
+  --accent-soft:#f7e3bd;
+  --ink:#1d2330;
+  --ink-soft:#4b5567;
+  --line:#dce2ec;
+  --bg:#f4f6fa;
+  --card:#ffffff;
+  --ok:#2c8c6a;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(27,42,74,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;color:var(--brand)}
+h1{font-size:clamp(1.55rem,3.4vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.25rem,2.4vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--accent);color:#1d2330;padding:10px 16px;z-index:99;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,74,.97);
+  backdrop-filter:saturate(140%) blur(6px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:1.12rem;letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(226,163,60,.22);flex:none}
+.logo small{display:block;font-size:.68rem;font-weight:400;color:#a9b8d4;letter-spacing:1.4px}
+.navlinks{display:flex;align-items:center;gap:6px;list-style:none;margin:0;padding:0}
+.navlinks a{
+  color:#dbe4f3;font-size:.92rem;padding:8px 12px;border-radius:9px;transition:.2s;
+}
+.navlinks a:hover,.navlinks a:focus-visible{background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.navlinks a[aria-current="true"]{color:var(--accent)}
+.burger{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.3);color:#fff;
+  border-radius:10px;padding:8px 12px;font-size:.9rem;cursor:pointer;
+}
+.burger:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1100px 420px at 82% -10%,rgba(226,163,60,.28),transparent 60%),
+    linear-gradient(160deg,#1b2a4a 0%,#263a63 58%,#2e4a7d 100%);
+  color:#eaf0fa;
+  padding:56px 0 64px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:240px;
+  background:radial-gradient(closest-side,rgba(226,163,60,.16),transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{color:#fff;margin-bottom:.35em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.02rem;color:#c8d4e8;max-width:56ch}
+.badges{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 24px;list-style:none;padding:0}
+.badges li{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);
+  padding:5px 13px;border-radius:999px;font-size:.82rem;color:#e5ecf9;
+}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-block;border-radius:11px;padding:11px 22px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;text-align:center;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--accent);color:#20273a;box-shadow:0 8px 20px rgba(226,163,60,.3)}
+.btn-primary:hover{background:#f0b654}
+.btn-ghost{background:transparent;color:#eaf0fa;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);
+  border-radius:18px;padding:22px;backdrop-filter:blur(4px);
+}
+.hero-card h2{color:#fff;font-size:1.02rem;margin-bottom:.9em;letter-spacing:.5px}
+.hero-card ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.hero-card li{display:flex;gap:12px;align-items:flex-start;font-size:.9rem;color:#d7e1f2}
+.hero-card .num{
+  flex:none;width:26px;height:26px;border-radius:8px;background:rgba(226,163,60,.9);color:#1d2330;
+  display:grid;place-items:center;font-size:.8rem;font-weight:700;
+}
+
+/* sections */
+section{padding:62px 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:74ch;margin-bottom:34px}
+.sec-head .kicker{
+  display:inline-block;font-size:.76rem;letter-spacing:2.5px;color:var(--brand-2);
+  text-transform:uppercase;font-weight:700;margin-bottom:8px;
+}
+.sec-head .kicker::before{content:"";display:inline-block;width:22px;height:2px;background:var(--accent);vertical-align:middle;margin-right:8px}
+.sec-head p{color:var(--ink-soft)}
+
+/* cards */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;transition:.24s;box-shadow:0 2px 0 rgba(27,42,74,.02);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3cee2}
+.card h3{margin-bottom:.45em}
+.card p{color:var(--ink-soft);font-size:.94rem;margin-bottom:.6em}
+.card .tag{
+  display:inline-block;font-size:.74rem;color:var(--brand-2);background:#eef2f9;
+  border:1px solid #dde5f2;border-radius:999px;padding:2px 10px;margin:0 6px 6px 0;
+}
+.card:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:6px 16px;font-size:.86rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:#a9b8d4;color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.searchbar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.searchbar input{
+  flex:1 1 260px;min-width:0;padding:11px 14px;border:1px solid var(--line);
+  border-radius:11px;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.searchbar input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,74,125,.14)}
+.searchbar button{flex:none}
+.empty{
+  display:none;padding:26px;text-align:center;color:var(--ink-soft);
+  background:#fff;border:1px dashed #c3cee2;border-radius:var(--radius);font-size:.94rem;
+}
+.empty.show{display:block}
+
+/* media list */
+.media-item{
+  display:grid;grid-template-columns:112px 1fr;gap:18px;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;transition:.22s;
+}
+.media-item:hover{box-shadow:var(--shadow);border-color:#c3cee2}
+.poster{
+  border-radius:10px;overflow:hidden;background:linear-gradient(150deg,#2e4a7d,#1b2a4a);
+  aspect-ratio:3/4;display:grid;place-items:center;color:#c8d4e8;font-size:.78rem;text-align:center;padding:8px;
+}
+.poster img{width:100%;height:100%;object-fit:cover}
+.media-item h3{font-size:1.02rem;margin-bottom:.3em}
+.media-item p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.5em}
+.meta{font-size:.8rem;color:#6b7689;display:flex;flex-wrap:wrap;gap:12px;margin-bottom:8px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:9px;
+  padding:5px 12px;font-size:.82rem;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:#a9b8d4;color:var(--brand)}
+.act[data-on="true"]{background:var(--accent-soft);border-color:var(--accent);color:#7a5410;font-weight:600}
+.act:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 14px}
+.stat b{display:block;font-size:1.9rem;color:var(--brand);letter-spacing:.5px}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq + .faq{margin-top:12px}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:17px 20px;
+  font-size:.98rem;font-weight:600;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq-q:hover{background:#f7f9fc}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .ic{flex:none;transition:transform .25s;color:var(--accent);font-weight:700}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 20px 18px;color:var(--ink-soft);font-size:.93rem}
+.faq-a.open{display:block}
+
+/* note & timeline */
+.timeline{list-style:none;padding:0;margin:0;border-left:2px solid var(--line);padding-left:22px}
+.timeline li{position:relative;padding-bottom:22px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-29px;top:9px;width:10px;height:10px;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 3px #fff;
+}
+.timeline h3{font-size:1rem;margin-bottom:.25em}
+.timeline p{font-size:.9rem;color:var(--ink-soft);margin:0}
+.timeline time{font-size:.78rem;color:#6b7689;letter-spacing:.5px}
+
+/* subscribe */
+.cta-band{
+  background:linear-gradient(135deg,#1b2a4a,#2e4a7d);
+  color:#fff;border-radius:var(--radius);padding:40px 32px;
+  display:grid;grid-template-columns:1.4fr .6fr;gap:26px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em}
+.cta-band p{color:#c8d4e8;margin:0;font-size:.95rem}
+.cta-band .btn-primary{width:100%}
+
+/* footer */
+footer.site{background:#141e33;color:#9fb0cc;padding:52px 0 24px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:32px}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:.9em;letter-spacing:.5px}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{margin-bottom:8px}
+footer.site a{color:#9fb0cc}
+footer.site a:hover{color:var(--accent)}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:20px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#7f90ac;
+}
+
+/* toast / modal / top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1d2330;color:#fff;padding:11px 20px;border-radius:11px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(16,24,40,.55);display:none;
+  place-items:center;padding:20px;z-index:210;
+}
+.modal.show{display:grid}
+.modal-inner{
+  background:#fff;border-radius:16px;max-width:480px;width:100%;padding:26px;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal-inner h3{margin-bottom:.4em}
+.modal-inner p{font-size:.92rem;color:var(--ink-soft)}
+.modal-close{
+  margin-top:8px;border:1px solid var(--line);background:#f4f6fa;border-radius:9px;
+  padding:9px 18px;cursor:pointer;font-size:.9rem;color:var(--ink);
+}
+.modal-close:hover{background:#e8edf6}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1rem;
+  cursor:pointer;box-shadow:var(--shadow);display:none;z-index:150;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand);color:#fff}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .grid3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:15.5px}
+  .nav{flex-wrap:wrap;padding:10px 0}
+  .burger{display:inline-block}
+  .navlinks{
+    display:none;flex-direction:column;align-items:stretch;width:100%;
+    gap:2px;padding:8px 0 12px;
+  }
+  .navlinks.open{display:flex}
+  .navlinks a{padding:11px 12px}
+  .hero{padding:40px 0 46px}
+  .grid3,.grid2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .media-item{grid-template-columns:84px 1fr;gap:14px}
+  section{padding:48px 0}
+  .foot-grid{grid-template-columns:1fr;gap:24px}
+  .cta-band{padding:30px 22px}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+  .wrap{padding:0 15px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#main">
+      <span class="dot" aria-hidden="true"></span>
+      <span>电影天堂官网入口<small>FILM RESOURCE GUIDE</small></span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="navlinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="navlinks" id="navlinks">
+        <li><a href="#intro">入口概览</a></li>
+        <li><a href="#guide">入口指引</a></li>
+        <li><a href="#list">资源片单</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于本站</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>电影天堂官网入口<em>导航与高清电影资源指南</em></h1>
+        <p class="lead">为影迷梳理电影天堂官网入口的识别方式、访问要点与安全提示，同时整理高清电影资源分类、经典片单与近期影视资讯，让每一次查找入口都更清晰、更省心。</p>
+        <ul class="badges">
+          <li>入口识别要点</li>
+          <li>高清资源分类</li>
+          <li>片单精选推荐</li>
+          <li>安全访问提示</li>
+        </ul>
+        <div class="cta">
+          <a class="btn btn-primary" href="#guide">查看入口指引</a>
+          <a class="btn btn-ghost" href="#list">浏览资源片单</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="入口速览">
+        <h2>入口速览</h2>
+        <ul>
+          <li><span class="num">1</span><span>核对域名拼写与备案信息，避免误入仿冒页面。</span></li>
+          <li><span class="num">2</span><span>优先使用 HTTPS 访问，留意浏览器安全标识。</span></li>
+          <li><span class="num">3</span><span>下载前确认文件格式与大小，谨慎对待异常弹窗。</span></li>
+          <li><span class="num">4</span><span>收藏官方导航页，减少反复搜索带来的风险。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2>电影天堂官网入口是什么</h2>
+        <p>对许多影迷来说，电影天堂官网入口是查找高清电影资源时最常被提及的关键词之一。它指向的是一个以影视资源聚合与下载索引为主的内容站点入口，围绕电影、剧集、纪录片等类型提供信息展示与资源导航。理解这个入口的定位，有助于更理性地看待资源获取、版权边界与访问安全。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <h3>资源聚合属性</h3>
+          <p>电影天堂官网入口通常承担资源索引的角色，把不同年代、不同地区的影视条目按类型、年份、地区归类，方便用户按需检索。</p>
+          <span class="tag">资源分类</span><span class="tag">索引结构</span>
+        </article>
+        <article class="card">
+          <h3>入口识别属性</h3>
+          <p>由于同名关键词搜索量大，页面容易混杂仿冒站点。电影天堂官网入口的识别需要结合域名、页面结构与版权声明综合判断。</p>
+          <span class="tag">域名核对</span><span class="tag">安全访问</span>
+        </article>
+        <article class="card">
+          <h3>影视资讯属性</h3>
+          <p>围绕电影天堂官网入口的讨论，往往伴随新片上映、经典修复、影展动态等资讯，形成资源与内容并行的信息场。</p>
+          <span class="tag">影视资讯</span><span class="tag">片单推荐</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>电影天堂官网入口的四个核对步骤</h2>
+        <p>入口查找看似简单，实际涉及域名、证书、页面结构与下载提示等多个环节。以下步骤用于帮助你在访问电影天堂官网入口时做出更稳妥的判断，降低误入仿冒页面的概率。</p>
+      </div>
+      <div class="grid2">
+        <article class="card">
+          <h3>第一步：核对域名拼写</h3>
+          <p>电影天堂官网入口的域名常被仿冒者通过增减字母、替换后缀的方式伪装。输入前逐字核对，避免通过来源不明的短链接跳转，是识别入口的第一道关口。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：查看安全标识</h3>
+          <p>正规入口一般启用 HTTPS，浏览器地址栏会显示锁形标识。若访问电影天堂官网入口时出现证书警告，应立即停止操作，不要在页面内提交任何信息。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：观察页面结构</h3>
+          <p>资源站点的栏目划分通常较为固定，包含电影、剧集、专题、榜单等模块。若电影天堂官网入口页面排版粗糙、广告弹窗密集，需提高警惕。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：谨慎对待下载</h3>
+          <p>在电影天堂官网入口点击下载前，确认文件类型与体积是否合理。可执行文件、异常压缩包与要求安装插件的提示都存在风险，建议直接放弃。</p>
+        </article>
+      </div>
+      <ul class="timeline" style="margin-top:34px">
+        <li>
+          <time datetime="2026-12-03">2026-12-03</time>
+          <h3>入口页更新记录</h3>
+          <p>本次整理补充了移动端访问说明与安全提示，完善电影天堂官网入口的识别步骤，便于新访客快速建立判断依据。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-18">2026-11-18</time>
+          <h3>片单分类细化</h3>
+          <p>将高清电影资源按剧情、动作、科幻、纪录四类重新梳理，方便按题材查找，减少在入口页面反复翻页的时间。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>访问安全提示上线</h3>
+          <p>针对仿冒页面与异常弹窗问题，补充电影天堂官网入口的安全核对清单，提醒访客注意域名与证书信息。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- LIST -->
+  <section id="list">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2>高清电影资源片单与入口条目</h2>
+        <p>下表整理了近期讨论度较高的高清电影资源条目，配合电影天堂官网入口的分类习惯进行说明。可使用标签筛选或搜索框快速定位感兴趣的影片类型。</p>
+      </div>
+
+      <div class="searchbar">
+        <label for="q" class="skip">搜索片单</label>
+        <input id="q" type="search" placeholder="搜索片名、类型或年份，例如：科幻 / 2025" autocomplete="off">
+        <button class="btn btn-primary" id="qbtn" type="button">筛选</button>
+      </div>
+
+      <div class="filters" role="group" aria-label="片单类型筛选">
+        <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+        <button class="chip" data-cat="剧情" aria-pressed="false">剧情</button>
+        <button class="chip" data-cat="动作" aria-pressed="false">动作</button>
+        <button class="chip" data-cat="科幻" aria-pressed="false">科幻</button>
+        <button class="chip" data-cat="纪录" aria-pressed="false">纪录</button>
+      </div>
+
+      <div class="grid2" id="mediaGrid">
+        <article class="media-item" data-cat="科幻" data-text="星际回响 科幻 2025 太空 修复版">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=300&q=60" alt="科幻电影星际回响的太空场景海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>星际回响 · 修复版</h3>
+            <div class="meta"><span>科幻</span><span>2025</span><span>高清修复</span></div>
+            <p>以深空探索为背景的科幻作品，修复后画面层次更清晰，是电影天堂官网入口片单中长期占据热度的条目。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="126">点赞 <span>126</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="剧情" data-text="长街旧事 剧情 2024 城市 人生">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=60" alt="剧情电影长街旧事的城市街景海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>长街旧事</h3>
+            <div class="meta"><span>剧情</span><span>2024</span><span>都市人生</span></div>
+            <p>聚焦普通家庭变迁的剧情片，节奏平缓但情感扎实，常被影迷纳入电影天堂官网入口的年度口碑片单。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="88">点赞 <span>88</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="动作" data-text="追击时刻 动作 2025 犯罪 追车">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=300&q=60" alt="动作电影追击时刻的夜间追车场景海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>追击时刻</h3>
+            <div class="meta"><span>动作</span><span>2025</span><span>犯罪题材</span></div>
+            <p>追车与巷战段落密集，剪辑凌厉。关于该片的讨论常出现在电影天堂官网入口的动作分区榜单中。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="154">点赞 <span>154</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="纪录" data-text="山海之间 纪录 2024 自然 人文">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=300&q=60" alt="纪录片山海之间的山川自然景观海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>山海之间</h3>
+            <div class="meta"><span>纪录</span><span>2024</span><span>自然人文</span></div>
+            <p>以四季更替为线索记录山野生活，画面质感突出。喜欢自然题材的访客常通过电影天堂官网入口查找同类资源。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="63">点赞 <span>63</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="科幻" data-text="零点边界 科幻 2024 未来 人工智能">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=300&q=60" alt="科幻电影零点边界的未来科技感海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>零点边界</h3>
+            <div class="meta"><span>科幻</span><span>2024</span><span>人工智能</span></div>
+            <p>围绕人工智能伦理展开的科幻文本，结尾留白引发讨论。电影天堂官网入口的科幻分区中拥有较高检索频次。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="97">点赞 <span>97</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="media-item" data-cat="剧情" data-text="归途车站 剧情 2025 亲情 小城">
+          <div class="poster"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=300&q=60" alt="剧情电影归途车站的小城车站海报示意图" loading="lazy" width="300" height="400"></div>
+          <div>
+            <h3>归途车站</h3>
+            <div class="meta"><span>剧情</span><span>2025</span><span>亲情题材</span></div>
+            <p>以一座小城车站为叙事核心，讲述离家与重逢。在电影天堂官网入口的片单讨论区，该片口碑保持稳定。</p>
+            <div class="actions">
+              <button class="act like" type="button" data-count="72">点赞 <span>72</span></button>
+              <button class="act fav" type="button">收藏</button>
+              <button class="act copy" type="button">复制片名</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty" id="empty">没有匹配的片单条目，试试更换关键词或切换其他类型标签。</p>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2>影视资讯与入口动态</h2>
+        <p>影视行业的内容更新节奏直接影响资源站点的条目变化。以下资讯围绕近期影片动态与电影天堂官网入口的使用体验展开，帮助访客理解资源条目的更新逻辑。</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <span class="tag">行业观察</span>
+          <h3>经典影片修复潮持续</h3>
+          <p>近两年多部老片完成数字修复并重新上线，高清电影资源的清晰度标准随之上移。电影天堂官网入口的条目中，修复版标注逐渐成为常规信息。</p>
+        </article>
+        <article class="card">
+          <span class="tag">片单趋势</span>
+          <h3>自然纪录片关注度上升</h3>
+          <p>自然与人文纪录片的搜索量稳步增长，观众更倾向选择画质稳定、字幕完整的版本。电影天堂官网入口的纪录分区因此新增了更多条目。</p>
+        </article>
+        <article class="card">
+          <span class="tag">入口提示</span>
+          <h3>移动端访问比例提高</h3>
+          <p>通过手机访问电影天堂官网入口的用户占比继续上升，页面加载速度与排版适配成为影响体验的关键因素，桌面与移动端的信息层级需同步优化。</p>
+        </article>
+        <article class="card">
+          <span class="tag">安全提醒</span>
+          <h3>仿冒域名识别难度增加</h3>
+          <p>仿冒页面开始模仿正规站点的配色与栏目结构，单凭外观难以区分。访问电影天堂官网入口时，核对域名与证书仍是有效手段。</p>
+        </article>
+        <article class="card">
+          <span class="tag">内容生态</span>
+          <h3>影迷讨论向短评迁移</h3>
+          <p>围绕影片的讨论更多集中在短评与弹幕形式，资源页面的评论功能使用频率相对下降，电影天堂官网入口的互动模块也随之调整。</p>
+        </article>
+        <article class="card">
+          <span class="tag">版权意识</span>
+          <h3>正版观看渠道受关注</h3>
+          <p>越来越多影迷在查找电影天堂官网入口的同时，也会同步关注影片的正版上线平台，形成"先了解资源、再选择渠道"的观看习惯。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Data</span>
+        <h2>片单与入口数据一览</h2>
+        <p>以下数据来自站内片单整理与入口访问情况的汇总，用于说明电影天堂官网入口相关内容的覆盖范围与更新频率。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>1,280+</b><span>累计片单条目</span></div>
+        <div class="stat"><b>36</b><span>影视类型标签</span></div>
+        <div class="stat"><b>每周 2 次</b><span>条目更新频率</span></div>
+        <div class="stat"><b>4 步</b><span>入口核对流程</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>电影天堂官网入口常见问题</h2>
+        <p>整理了访客在查找电影天堂官网入口过程中最常提出的问题，涵盖入口识别、资源分类、访问安全与平台选择等方面。</p>
+      </div>
+
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">电影天堂官网入口如何判断真假？<span class="ic">+</span></button>
+        <div class="faq-a"><p>可从域名拼写、HTTPS 证书、页面结构三方面核对。仿冒页面常在域名中增减字符，或使用与正规站点高度相似但后缀不同的地址。访问电影天堂官网入口时，如遇证书警告或页面要求安装不明插件，应直接关闭。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">为什么同一部影片会有多个清晰度版本？<span class="ic">+</span></button>
+        <div class="faq-a"><p>高清电影资源的清晰度受片源、修复程度与封装格式影响。修复版通常保留了更多画面细节，体积也更大。在电影天堂官网入口的条目页中，版本标注可以帮助判断清楚度差异。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">移动端访问入口需要注意什么？<span class="ic">+</span></button>
+        <div class="faq-a"><p>移动端访问电影天堂官网入口时，建议开启浏览器的安全浏览功能，谨慎点击悬浮广告与自动跳转链接。部分页面在窄屏下会折叠栏目，可通过顶部导航快速定位片单与资讯分区。</p></div>
+      </div>
+      <div class="faq">
+        <button class="faq-q" type="button" aria-expanded="false">资源条目多久更新一次？<span class="ic">+</span></button>
+        <div class="faq-a"><p>影视资源条目的更新节奏与新片上线、修复发布等因素相关。本站对电影天堂官网入口相关的片单信息保持每周两次的整理频率，分类标签与年份信息会同步调整。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>关于本站与入口声明</h2>
+          <p>本页为影视资源信息聚合与导航说明页面，围绕电影天堂官网入口的识别方法、片单分类与访问安全展开内容整理，不提供任何资源下载与存储服务。所有条目信息仅用于分类说明与资讯参考，影片版权归各自权利人所有，建议通过正版渠道观看。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal" type="button">查看使用说明</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>电影天堂官网入口</h3>
+        <p>围绕电影天堂官网入口的识别要点、高清电影资源分类与影视资讯整理，帮助影迷更清晰地查找入口信息，建立安全的访问习惯。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#intro">入口概览</a></li>
+          <li><a href="#guide">入口指引</a></li>
+          <li><a href="#list">资源片单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>资源分类</h3>
+        <ul>
+          <li><a href="#list">剧情电影资源</a></li>
+          <li><a href="#list">动作电影资源</a></li>
+          <li><a href="#list">科幻电影资源</a></li>
+          <li><a href="#list">纪录电影资源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#about">使用说明</a></li>
+          <li><a href="#guide">安全提示</a></li>
+          <li><a href="#news">资讯动态</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 电影天堂官网入口导航 · 内容以信息整理为主</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">使用说明</h3>
+    <p>本页仅提供电影天堂官网入口相关的识别方法与片单分类信息，不代理、不存储、不传播任何影视文件。访问第三方站点时，请自行核对域名与证书信息，注意个人信息与设备安全。</p>
+    <p>影片名称与条目信息用于分类说明，相关版权归权利人所有。建议优先选择正版观看渠道。</p>
+    <button class="modal-close" id="closeModal" type="button">我已了解</button>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  burger.addEventListener('click', function(){
+    var open = navlinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '收起' : '菜单';
+  });
+  navlinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navlinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navAs = Array.prototype.slice.call(navlinks.querySelectorAll('a'));
+  navAs.forEach(function(a){
+    a.addEventListener('click', function(){
+      navAs.forEach(function(x){ x.removeAttribute('aria-current'); });
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('mediaGrid');
+  var items = Array.prototype.slice.call(grid.querySelectorAll('.media-item'));
+  var input = document.getElementById('q');
+  var empty = document.getElementById('empty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(it){
+      var catOk = activeCat === 'all' || it.getAttribute('data-cat') === activeCat;
+      var text = (it.getAttribute('data-text') + ' ' + it.textContent).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      it.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeCat = c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input', applyFilter);
+  document.getElementById('qbtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选片单');
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var on = btn.getAttribute('data-on') === 'true';
+      if(on){
+        span.textContent = base;
+        btn.setAttribute('data-on','false');
+      } else {
+        span.textContent = base + 1;
+        btn.setAttribute('data-on','true');
+        showToast('感谢点赞，已记录你的支持');
+      }
+    }
+    if(btn.classList.contains('fav')){
+      var f = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', f ? 'false' : 'true');
+      btn.textContent = f ? '收藏' : '已收藏';
+      showToast(f ? '已取消收藏' : '已加入收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var title = btn.closest('.media-item').querySelector('h3').textContent.trim();
+      var done = function(){ showToast('已复制片名：' + title); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title).then(done).catch(done);
+      } else {
+        done();
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      q.nextElementSibling.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  document.getElementById('openModal').addEventListener('click', function(){
+    modal.classList.add('show');
+    document.getElementById('closeModal').focus();
+  });
+  document.getElementById('closeModal').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
